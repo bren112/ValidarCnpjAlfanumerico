@@ -66,7 +66,3 @@ A aplicação realiza automaticamente o cálculo e validação dos dígitos veri
 O principal objetivo deste projeto é servir como referência para desenvolvedores que precisem adaptar sistemas à nova estrutura do CNPJ alfanumérico.
 
 ---
-
-## ⚠️ Observação
-
-Este projeto possui finalidade educacional e de estudo sobre a adaptação de sistemas para o novo padrão de CNPJ definido pela Receita Federal.
